@@ -7,6 +7,7 @@ import java.util.Scanner;
 public class MovieWatchlist {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+        System.out.println(1);
 // Start with an empty watchlist (no sample data)
         ArrayList<String> watchlist = new ArrayList<>();
         HashMap<String, Double> ratings = new HashMap<>();
